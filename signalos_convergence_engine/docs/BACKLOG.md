@@ -29,6 +29,9 @@
   filed dates + `as_of()` filter + `compute_capital_efficiency(asof_date=...)`. ✅
 - **DATA-004** IV-history store (`iv_store.py` + `update_iv_history.py`): true
   52-week IV rank instead of the cross-sectional fallback. ✅
+- **MCP-001** SignalOS MCP server (`scripts/signalos_mcp.py`): run_screen, get_signals,
+  get_watchlist, get_proposals, get_book_risk, run_backtest, check_credentials - lets any
+  MCP agent talk to the engine directly. Read/compute only. ✅
 - **EXEC-002** Tradier options broker (`tradier_broker.py`): single-leg + multileg
   defined-risk orders with OCC symbols, preview-before-place, two-barrier safety
   — executes the options edge that RH's equities-only beta can't. ✅
